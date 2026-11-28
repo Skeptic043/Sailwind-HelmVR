@@ -89,27 +89,30 @@ Keyboard shortcuts such as `BoatCameraKey` and `RecenterKey` accept any key name
 
 No known incompatibilities. HelmVR includes built-in VR control support for these mods when installed:
 
-- [Dizzy Firewood Bundle](https://github.com/foxyv/DizzyFirewoodBundle) (Bundle Up): pull `Trigger` while holding food, firewood, or hooks aimed at a matching piece to bundle them, or pull `Trigger` empty-handed on loose items in a crate or on deck to gather them
 - [Dizzy Clothesline](https://github.com/foxyv/DizzyClothesline): pull `Trigger` empty-handed on two empty lamp hooks to tie a line, and release `Grip` while aiming along the line to hang items at your aim point
+- [Dizzy Firewood Bundle](https://github.com/foxyv/DizzyFirewoodBundle) (Bundle Up): pull `Trigger` while holding food, firewood, or hooks aimed at a matching piece to bundle them, or pull `Trigger` empty-handed on loose items in a crate or on deck to gather them
 - [Dizzy Nudge](https://github.com/foxyv/HammerNudge): while holding a hammer aimed at a nudgeable item, hold your off-hand `Trigger` and use the left stick (horizontal) and right stick up/down (vertical) to nudge, hold off-hand `Grip` to rotate, and tap `A` or click the right stick to level
 
 HelmVR has also been tested alongside these mods:
 
+- [Dizzy Sailwind Fixes](https://github.com/foxyv/dizzy_sailwind_fixes)
+- [FurstMate](https://github.com/Dixiecapt/FurstMate)
 - [Hooks Hang More](https://github.com/bryon82/SailwindHooksHangMore)
+- [Keevi Fixes](https://github.com/KeeviDev/SailwindKeeviFixes)
 - [MoreSailwindSails](https://github.com/sum-rock/MoreSailwindSails)
+- [NAND Fixes](https://github.com/NANDbrew/NANDFixes)
+- [New Beginnings](https://github.com/Skeptic043/sailwind-new-beginnings)
+- [Performance Tweaks](https://github.com/KeeviDev/SailwindPerformanceTweaks)
+- [RadFixes](https://github.com/bryon82/SailwindRadFixes)
 - [Sail-a-dex](https://github.com/bryon82/SailwindSail-a-dex)
-- [Scrambled Seas](https://github.com/NANDbrew/scrambled-seas)
 - [Sailwind Difficulty](https://github.com/NANDbrew/SailwindDifficulty)
+- [Sailwind Radio](https://github.com/Skeptic043/Sailwind-Radio)
+- [Scrambled Seas](https://github.com/NANDbrew/scrambled-seas)
+- [Ship Shuffle](https://github.com/Skeptic043/ship-shuffle)
 - [ShipShape](https://github.com/NANDbrew/ShipShape)
+- [Shipyard Expansion](https://github.com/NANDbrew/ShipyardExpansion)
 - [Voyage Recorder](https://github.com/Skeptic043/sailwind-voyage-recorder)
 - [Windicators](https://github.com/NANDbrew/Windicators)
-- [Shipyard Expansion](https://github.com/NANDbrew/ShipyardExpansion)
-- [Dizzy Sailwind Fixes](https://github.com/foxyv/dizzy_sailwind_fixes)
-- [Keevi Fixes](https://github.com/KeeviDev/SailwindKeeviFixes)
-- [NAND Fixes](https://github.com/NANDbrew/NANDFixes)
-- [RadFixes](https://github.com/bryon82/SailwindRadFixes)
-- [Performance Tweaks](https://github.com/KeeviDev/SailwindPerformanceTweaks)
-- [Sailwind Radio](https://github.com/Skeptic043/Sailwind-Radio)
 
 ## Known issues
 
