@@ -12,7 +12,7 @@ HelmVR builds on UUVR and requires it to run.
 ## Install
 
 > [!WARNING]
-> Sailwind can keep opening in VR after you stop using HelmVR, so read [Switching between VR and flatscreen](#switching-between-vr-and-flatscreen) before installing to know how to get back to your monitor.
+> Sailwind can keep opening in VR after you stop using HelmVR. Read [Switching between VR and flatscreen](https://github.com/Skeptic043/Sailwind-HelmVR#switching-between-vr-and-flatscreen) before installing to know how to get back to your monitor.
 
 ### Sailwind Mod Synchronizer (recommended)
 
