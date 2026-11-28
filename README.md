@@ -101,6 +101,7 @@ HelmVR has also been tested alongside these mods:
 - [Keevi Fixes](https://github.com/KeeviDev/SailwindKeeviFixes)
 - [MoreSailwindSails](https://github.com/sum-rock/MoreSailwindSails)
 - [NAND Fixes](https://github.com/NANDbrew/NANDFixes)
+- [NAND Tweaks](https://github.com/NANDbrew/NANDTweaks)
 - [New Beginnings](https://github.com/Skeptic043/sailwind-new-beginnings)
 - [Performance Tweaks](https://github.com/KeeviDev/SailwindPerformanceTweaks)
 - [RadFixes](https://github.com/bryon82/SailwindRadFixes)
