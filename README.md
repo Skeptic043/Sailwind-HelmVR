@@ -11,6 +11,9 @@ HelmVR builds on UUVR and requires it to run.
 
 ## Install
 
+> [!WARNING]
+> Sailwind can keep opening in VR after you stop using HelmVR, so read [Switching between VR and flatscreen](#switching-between-vr-and-flatscreen) before installing to know how to get back to your monitor.
+
 ### Sailwind Mod Synchronizer (recommended)
 
 Install HelmVR through [Sailwind Mod Synchronizer](https://github.com/foxyv/SailwindModSynchronizer/releases/latest) by adding it to a ModPack. Mod Sync offers to install UUVR alongside it and sets up BepInEx 5 automatically.
