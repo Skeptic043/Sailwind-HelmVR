@@ -34,7 +34,7 @@ Start SteamVR with your headset connected, then launch your VR pack with `Play` 
 
 ## Controls
 
-Button names are for Quest Touch controllers. If `A` and `X` act like `B` and `Y` on your controller, turn on `SwapFaceButtons` in [BepInEx Configuration Manager](https://github.com/BepInEx/BepInEx.ConfigurationManager).
+Button names are for Quest Touch controllers. If `A` and `X` act like `B` and `Y` on your controller, turn on `SwapFaceButtons` in Sinai's [BepInExConfigManager](https://github.com/sinai-dev/BepInExConfigManager/releases).
 
 | Action | Control |
 | --- | --- |
