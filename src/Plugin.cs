@@ -26,7 +26,7 @@ namespace HelmVR
     {
         public const string Guid = "com.skeptic043.sailwind.helmvr";
         public const string PluginName = "HelmVR";
-        public const string Version = "0.11.1";
+        public const string Version = "0.11.2";
         private const string UuvrGuid = "raicuparta.uuvr-legacy";
 
         internal static ManualLogSource Log { get; private set; }

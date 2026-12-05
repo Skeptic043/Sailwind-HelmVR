@@ -4,7 +4,7 @@
     <TargetFramework>netstandard2.0</TargetFramework>
     <AssemblyName>HelmVR</AssemblyName>
     <RootNamespace>HelmVR</RootNamespace>
-    <Version>0.11.1</Version>
+    <Version>0.11.2</Version>
     <Product>HelmVR</Product>
     <Description>Playable VR mode for Sailwind alongside UUVR.</Description>
     <GenerateDocumentationFile>false</GenerateDocumentationFile>

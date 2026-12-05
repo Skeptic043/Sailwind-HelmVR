@@ -1,9 +1,10 @@
 # Changelog
 
-## 0.11.1
+## 0.11.2
 
 ### Fixed
 - On Sailwind 1.0, the fish that appear while sleeping now follow `ShowSleepParticles` and stay steady during 16x sleep
+- Playing in VR no longer overwrites the flatscreen field of view setting with the headset's
 
 ## 0.11.0
 

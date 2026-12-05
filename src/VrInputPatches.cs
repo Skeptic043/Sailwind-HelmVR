@@ -310,6 +310,15 @@ namespace HelmVR
             if (UnityEngine.XR.XRSettings.isDeviceActive) Settings.VRLookEnabled = true;
         }
 
+        // The FOV slider saves Camera.main.fieldOfView back to the "fov" PlayerPref a few frames after the menu loads.
+        // In VR that is the headset's own FOV, and PlayerPrefs are shared with flatscreen play, so never save it.
+        [HarmonyPatch(typeof(GPButtonSliderVolume), "SetValue")]
+        [HarmonyPrefix]
+        private static bool SliderSetValuePrefix(GPButtonSliderVolume __instance)
+        {
+            return __instance.type != SliderType.fov || !UnityEngine.XR.XRSettings.isDeviceActive;
+        }
+
         [HarmonyPatch(typeof(MouseLook), "Update")]
         [HarmonyPrefix]
         private static bool MouseLookUpdatePrefix()
