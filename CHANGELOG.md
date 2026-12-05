@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.11.1
+
+### Fixed
+- On Sailwind 1.0, the fish that appear while sleeping now follow `ShowSleepParticles` and stay steady during 16x sleep
+
 ## 0.11.0
 
 ### Added

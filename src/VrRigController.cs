@@ -116,6 +116,8 @@ namespace HelmVR
         private static readonly FieldInfo ScreenFadeMaterialField = AccessTools.Field(typeof(OVRScreenFade), "fadeMaterial");
         private static readonly FieldInfo SleepUiParticlesField = AccessTools.Field(typeof(SleepUI), "particles");
         private static readonly FieldInfo SleepUiRecoveryParticlesField = AccessTools.Field(typeof(SleepUI), "recoveryParticles");
+        // Sailwind 1.0 adds a fish emitter to the sleep particles. Older builds have no such field.
+        private static readonly FieldInfo SleepUiFishParticlesField = AccessTools.Field(typeof(SleepUI), "particles2");
 
         private void Awake()
         {
@@ -799,6 +801,9 @@ namespace HelmVR
             bool show = Plugin.ShowSleepParticlesConfig.Value;
             ApplySleepParticleVisibility(SleepUiParticlesField?.GetValue(_sleepUi) as ParticleSystem, show, GameState.sleeping && !GameState.recovering);
             ApplySleepParticleVisibility(SleepUiRecoveryParticlesField?.GetValue(_sleepUi) as ParticleSystem, show, GameState.recovering);
+            // Sailwind decides when fish appear, so only replay them while it has their emission on.
+            ParticleSystem fish = SleepUiFishParticlesField?.GetValue(_sleepUi) as ParticleSystem;
+            ApplySleepParticleVisibility(fish, show, fish != null && fish.emission.enabled);
         }
 
         private static void ApplySleepParticleVisibility(ParticleSystem ps, bool show, bool shouldEmit)
