@@ -16,7 +16,7 @@ HelmVR builds on UUVR and requires it to run.
 
 ### Sailwind Mod Synchronizer (recommended)
 
-Install HelmVR through [Sailwind Mod Synchronizer](https://github.com/Skeptic043/SailwindModSynchronizer/releases) by adding it to a ModPack. Mod Sync offers to install UUVR alongside it and sets up BepInEx 5 automatically.
+Install HelmVR through [Sailwind Mod Synchronizer](https://github.com/foxyv/SailwindModSynchronizer/releases/latest) by adding it to a ModPack. Mod Sync offers to install UUVR alongside it and sets up BepInEx 5 automatically.
 
 ### Rai Pal (alternative)
 
